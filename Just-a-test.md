@@ -1,0 +1,1 @@
+This package allows any Eloquent model record to have a custom URL associated to it.
